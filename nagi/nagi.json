@@ -1,2 +1,2 @@
-{"app":"nagi","version":"0.2.1","url":"https://github.com/Latest64/app-releases/raw/de442c5abe650c0301f78ad62b276d90253adf17/nagi/Nagi.exe","size":10598400,"sha512":"7d6c4b37e7ed6de0776653c6cc6c3a56bb6a926301635b0e44100c11f01560be998c73505c42023d42aac327eaa9b42fedeeebbdae79eb37a329c72cbd5204fe","notes":["ゲームからデスクトップやほかの窓に切り替えると、コントローラーで操作できるようになりました。ゲームに戻ると、すぐ休みます。"]}
-cho/eY4/th9IizVi6J+F5Ee2yIirF8l0xst57wqkAMEO15PZhIZY4SvHMyxjuvOXrFnlInu0SYbpjHQbyBlpAQ==
+{"app":"nagi","version":"0.2.2","url":"https://github.com/Latest64/app-releases/raw/9a0f4b1063ca13bb3bffc9c5518b971a2fdae8e4/nagi/Nagi.exe","size":10662400,"sha512":"bfe64b76ed00f58ca2e16255475588e0b967dc2020cb9bf272bd19d5660c656fe921e8096c698a3188d6e264917802dfebf976aa73cd663702889ba83c172026","notes":["コントローラーで動かしている間は、専用のカーソルになります。色と大きさは「動き」で選べます。","開いた直後に、コントローラーが効かないことがある問題への備えも入れました。"]}
+o+SqNa9IYHl7ap3cLLB3/E3GQ61gRZ2KeZHDNnmBSJwocOFepDeakZs/f4kS+yoSWQiZXXWmUA9RF+x/R61ZCw==
