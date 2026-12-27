@@ -1,2 +1,2 @@
-{"app":"nagi","version":"0.2.2","url":"https://github.com/Latest64/app-releases/raw/9a0f4b1063ca13bb3bffc9c5518b971a2fdae8e4/nagi/Nagi.exe","size":10662400,"sha512":"bfe64b76ed00f58ca2e16255475588e0b967dc2020cb9bf272bd19d5660c656fe921e8096c698a3188d6e264917802dfebf976aa73cd663702889ba83c172026","notes":["コントローラーで動かしている間は、専用のカーソルになります。色と大きさは「動き」で選べます。","開いた直後に、コントローラーが効かないことがある問題への備えも入れました。"]}
-o+SqNa9IYHl7ap3cLLB3/E3GQ61gRZ2KeZHDNnmBSJwocOFepDeakZs/f4kS+yoSWQiZXXWmUA9RF+x/R61ZCw==
+{"app":"nagi","version":"0.2.3","url":"https://github.com/Latest64/app-releases/raw/407de7ee4ccc76ca393353dc9b8881aa956165e4/nagi/Nagi.exe","size":10712576,"sha512":"07328fdce846f11c6d98a5d4794b64fc88f16cbf911856a02353d3666bbb3a34945d84ae954800ab43826d9373032915639f8281751bcebf34faf4668aab5ebf","notes":["専用のカーソルを、小さな点と水の輪の、暖かく落ち着いた形に描き直しました。","輪は、動かすと広がり、止めると静まります。色は、朝焼け、灯り、桜、月から選べます。"]}
+78DXaUi7BsOwelGrJhj0CfFh26/0gyGtkxpD1veg6Y8OM5lhMrNB6mRkpM6vWXdhgsxcJH3sdV8dxocgY5d+Dw==
