@@ -3,3 +3,4 @@
 自作アプリの配布場所です。アプリが自分で新しい版を取りに来ます。
 
 - `nagi/` 凪(なぎ): ゲームのコントローラーでWindowsを操作するアプリ。`Nagi.exe` が最新版、`nagi.json` が署名付きの案内です。
+- `hoshiwari/` ほしわり: 星を割って村を育てるAndroidのゲーム(試し用)。`hoshiwari.apk` が最新版、`hoshiwari.json` が署名付きの案内です。
