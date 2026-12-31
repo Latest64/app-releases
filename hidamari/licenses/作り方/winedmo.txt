@@ -1,0 +1,8 @@
+winedmo.so は、Wine 12.0-rc3 のソースを1行も変えず、Ubuntu 26.04 のffmpeg(libavformat 62)に合わせて作り直した物です。
+winedmo-source.tar.xz に、この部品を作るのに使ったソースと見出しファイル、設定(include/config.h)、許諾(COPYING.LIB)がすべて入っています。
+作り方(Ubuntu 26.04、gcc、libavformat-dev libavcodec-dev libavutil-dev):
+  for c in unix_demuxer unix_media_type unixlib; do gcc -c -O2 -fPIC -fvisibility=hidden -D__WINESRC__ -DWINE_UNIX_LIB -Iinclude -Idlls/winedmo -I/usr/include/x86_64-linux-gnu -o $c.o dlls/winedmo/$c.c; done
+  gcc -shared -Wl,-Bsymbolic -Wl,-soname,winedmo.so -o winedmo.so unix_demuxer.o unix_media_type.o unixlib.o /usr/lib/x86_64-linux-gnu/wine/x86_64-unix/ntdll.so -lavformat -lavcodec -lavutil
+入れ替えたいときは、作った物を /usr/lib/x86_64-linux-gnu/wine/x86_64-unix/winedmo.so に置きます(ひだまりの make/root.sh と wine/ を書き換えて組み立てる)。
+Wine全体のソース: https://dl.winehq.org/wine/source/12.0/  Ubuntuの元のソース: https://snapshot.ubuntu.com/ubuntu/20261230T000000Z/pool/universe/w/wine/
+zlib1.dll は、Ubuntuのwineの部品に入っている物に「Wine builtin DLL」という印(32文字)を付けただけです(zlibの許諾)。

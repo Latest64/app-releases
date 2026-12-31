@@ -1,0 +1,19 @@
+ひだまり(仮の名前)で使っている部品と、その許諾
+
+配っている物(ひだまり.exe)に入っている物。許諾の全文は、この隣の「許諾の全文.txt」
+・ひだまりの画面、組み立て方、更新の係、ひだまり.exe  自作
+・画面の部品とつなぐための通信の決まり(wlr-protocols)  HPND
+・Wineの部品2つ(winedmo.so、zlib1.dll)  LGPL 2.1以降 / zlib
+  winedmo.soはWine 12.0-rc3のソースのまま、Ubuntuのffmpegに合わせて作り直した物。zlib1.dllはWineに入っている物に、Wineの部品である印を付けた物
+  ソースと作り方は、この隣の「作り方」に全部入っている
+・DXVK 2.6(DirectX 8から11をVulkanで動かす部品)  zlib/libpng  https://github.com/doitsujin/dxvk/tree/v2.6
+  中に libdisplay-info(MIT)、OpenVR(BSD 3条項)、Source Code Proの字(SIL OFL 1.1)、MinGW-w64とGCCの小さな部品が入っている
+・Goの標準の部品  BSD 3条項
+
+使う人のPCが、公式の置き場所から直接取る物(配る物には入っていない)
+・Ubuntu 26.04 LTSの部品(Linux、Mesa、GTK、labwc、Epiphany、フォントなど)  https://snapshot.ubuntu.com と https://cdimage.ubuntu.com  それぞれの許諾は /usr/share/doc/部品の名前/copyright
+・Wine 12.0-rc3(Ubuntu 27.04の部品)  LGPL 2.1以降
+・仮想マシンのQEMU  GPL 2、OVMF  BSD 2条項  どちらもUbuntuの部品
+・Steamは入っていない。使う人が「Steamを入れる」を選ぶと、Valveから直接取る
+
+「Ubuntu」はCanonicalの商標、「Windows」はMicrosoftの商標、「Steam」はValveの商標です。ひだまりは、これらの会社とは関係がありません。
