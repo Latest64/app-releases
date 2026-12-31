@@ -1,0 +1,6 @@
+VERSION=0.4.0
+FILE=Hidamari.exe
+AT=7237314
+SIZE=12652336
+SHA256=f45adae8a70f180d9da2fb215d214237c108f7f98b119e115f6d6cea9e176bae
+FROM=https://raw.githubusercontent.com/yoakekobo/app-releases/ea52ecae9990b3aac9ea5703761e44a7a01826cc/hidamari
