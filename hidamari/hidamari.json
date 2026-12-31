@@ -1,2 +1,2 @@
-{"app":"hidamari","version":"0.4.0","url":"https://raw.githubusercontent.com/yoakekobo/app-releases/ea52ecae9990b3aac9ea5703761e44a7a01826cc/hidamari/Hidamari.exe","size":20240896,"sha512":"213939b961cf1d7b9892cb5ca2286154cd618c33b8dbb1ea6e8a6c071b920c468c1d6d587ebb30f4b6d0780edd7d085ef538a90dff375197320f997a83e16f5e","notes":["VirtualBoxなしで、ひだまり.exeを開くだけで動くようにしました。1つの環境が自動で新しくなります。"]}
-Sz8nHHRZ/4zN/JTnM5IFJIqefK/w/B3HNbGrdHtvrvyroYQQi7J0LUd2D9djIlC3Ipo6YCrbhCNeNaZf7e21BA==
+{"app":"hidamari","version":"0.4.1","url":"https://raw.githubusercontent.com/yoakekobo/app-releases/5bd781ca12d6d59abf22a35e0fcd21320bad979e/hidamari/Hidamari.exe","size":20262400,"sha512":"56a65e11c0b9ac862125c88360107e16d1c2dd8d463ee932ef9d428b772c6a6107687d31f7d148a3afbea360e51247b805e38fa5d67251a4cd8c2e67ebed808d","notes":["中の書類の守りを強くしました。WSLの返事がおかしいときや、ディスクの空きが少ないときも、書類を消したり、ディスクをいっぱいにしたりしません。"]}
+Akx3ZoIfXYXwADL6kTpx/O+YSyXWcWE9vecRw3IBkj8KBQOmiRR/Z+fkQ+ogWk70igq3EX4NVrSqe/muC0myDQ==
